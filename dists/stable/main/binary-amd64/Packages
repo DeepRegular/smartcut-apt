@@ -1,0 +1,23 @@
+Package: smartcut
+Architecture: amd64
+Version: 0.9.11
+Priority: optional
+Section: video
+Maintainer: mevius <supernova@supersolenoid.com>
+Installed-Size: 122384
+Depends: libaom3 (>= 3.2.0), libasound2 (>= 1.0.29), libbz2-1.0, libc6 (>= 2.35), libcairo2 (>= 1.10.0), libdbus-1-3 (>= 1.9.14), libgcc-s1 (>= 4.2), libgdk-pixbuf-2.0-0 (>= 2.36.9), libglib2.0-0 (>= 2.65.1), libgtk-3-0 (>= 3.21.5), libjavascriptcoregtk-4.1-0, liblzma5 (>= 5.1.1alpha+20120614), libmp3lame0 (>= 3.100), libopus0 (>= 1.1), libsoup-3.0-0 (>= 3.0.3), libstdc++6 (>= 11), libvorbis0a (>= 1.1.2), libvorbisenc2 (>= 1.1.2), libwebkit2gtk-4.1-0 (>= 2.41.90), zlib1g (>= 1:1.2.0.2)
+Filename: pool/main/s/smartcut/smartcut_0.9.11_amd64.deb
+Size: 31761096
+MD5sum: 78e7fa1d2873c0c5ffdad2c84b5426cb
+SHA1: d3d2eb31d407b338b7615a1eaee8626093bd5e28
+SHA256: b5512d33ea5b68e08245437add374fd1f1e4ad1e5e60f3b621b1ea37341e2d4d
+SHA512: b2dac557dcc8078f0c806cb645e4a5202ffcefa40d861e9ebd55e0d3f5faf2e2766b1dc90d6453a4433f0757e89c04e6c630f86d22debf7a9b0e4973c2076b49
+Homepage: https://github.com/DeepRegular/SmartCut
+Description: スマートレンダリング対応の動画カットツール
+ カット点にかかる部分 GOP だけを再エンコードし、残りはビット単位でそのまま
+ コピーする動画カットツール。MPEG-2 TS / MP4 に対応し、CM 境界の検出とシーン
+ 検出を備える。
+ .
+ GUI は smartcut、コマンドライン版は smartcut-cli。FFmpeg 7.1 とエンコーダーは
+ /usr/lib/smartcut に同梱しているので、Ubuntu 22.04 以降で動く。
+
