@@ -1,0 +1,20 @@
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Fri, 18 Dec 2026 13:39:53 +0000
+Description: SmartCut 0.9.16
+Label: SmartCut
+Origin: SmartCut
+Suite: stable
+MD5Sum:
+ 6dfbfc694f974004dc9e432bf4de7aac             1569 main/binary-amd64/Packages
+ e32c45382b7f7491abe3adad3006ad30             1038 main/binary-amd64/Packages.gz
+SHA1:
+ 40dcd88c25a503f3c2b399300bf6f03db173323e             1569 main/binary-amd64/Packages
+ 996ee677dbd39023ce0219c7d88a6568f5b7acab             1038 main/binary-amd64/Packages.gz
+SHA256:
+ a0fb591c7dcffef4508d04091bdcf5810142354b970457a756b62236c0221fc4             1569 main/binary-amd64/Packages
+ bdf410d66a24efe072b22ee9a36fbd200e2ffda52f9b95c0d85b74287f35ae60             1038 main/binary-amd64/Packages.gz
+SHA512:
+ 7a789b2424de25368a0e421f2e21874cf73a92dc96998d898500dc91f7834e3484d1f4fec7f5e305b04a1a46444d9a34fa3759d8c87e383e4f79d6c4fae17c63             1569 main/binary-amd64/Packages
+ b78da00d01c200ec63ce6f1957ad85982a9c1385cfed10b15520a80e2c5ceef7f8724a4b4bb12c1727a910ec2fe445bdc797f9688e7c523fbe96eff540a8fa14             1038 main/binary-amd64/Packages.gz
