@@ -1,0 +1,39 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Mon, 28 Dec 2026 15:33:27 +0000
+Description: SmartCut 0.9.24
+Label: SmartCut
+Origin: SmartCut
+Suite: stable
+MD5Sum:
+ c371e17681d8bb68600f6865d0180a78             1569 main/binary-amd64/Packages
+ 64d34b8f3ec56e72590b31443ddcfa72             1034 main/binary-amd64/Packages.gz
+SHA1:
+ b7b9d442852c1e174bb94c4755cd17540b4840f6             1569 main/binary-amd64/Packages
+ 16cd7e48300b30f8ad32bcc540ae8d721ce4b36d             1034 main/binary-amd64/Packages.gz
+SHA256:
+ 029ec34face11f4a08ec13b4a71d7fe0d86b1f40fd177d9681f7a6f9fd3b9476             1569 main/binary-amd64/Packages
+ 1338f90d6bf58a5b5c8cc9a10b27e11b4c0878494ac445d1efdf800f84f6786f             1034 main/binary-amd64/Packages.gz
+SHA512:
+ 43409b99d47071e1cd067d34ac3872faab365e17c933d7ea18e2a23f2ee03ff7484516a07c098b61261e2d205c43e831035275ddf7df15ec4538db20452e16c4             1569 main/binary-amd64/Packages
+ 46429e92cb6844981e52ed9c1c3151386f42d66eb2123c8073837024b5970c0314a2627c1edb399cd4e5c463f8ee324f42a7818e99745be0f129a8fe447aa409             1034 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEE6KKs0jZYHd32iuf/oNzGVTPGCNoFAmsygUcACgkQoNzGVTPG
+CNodmw//Xn00bif4LBodoF/bi3PQ8469ZePOp8By1K9L5NnSH25QV48W7UdsKTXv
+PrxdmYA9aqLwiv4l83J/MOzWzSbiZeS2omPqfknMYKvOb7Onoixc785ibRZk0zw8
+JQfofaQD714z/doYS+p6qgOEvHgIxd3D8Tqts1Sk5YykAp/CicjMfRaWjdcvrF83
+AsE8Yj4EUom43UT2giX6HM/bvGFovDraKT6q6Pf3B+ikS2RntUVo089h9JsYVbrr
+q9aRXu1s4w6MkOHbxXLKa1jl7MWuUKqZNZipCfT9Ip+Melh3HnoZA+YMygyaJEau
+GFvXevu/0IQonDe67T+UzJQS9MFoUFi+KFr0zFsc4BIrW+lFHDgv6aHzLLn+elP4
+3F/kdeyjYkRPM5KrEOkzvVEyuPsc2eaWFkyEsofL9PPCWMMJrtSjVkLNoKdsRbQR
+vqizdFYH9/9Tu5nOLqJPPjlKwSJQdGCzEO+iOmg5UZcp+tSre/eEjBubw/5kdiOZ
+li37Abq1A93uduh3F/XTjKK2dYSA6do+aNGcb2Eux7XXoCm5kYpkvnnMVHFvcNub
+JEUsneHBcljvOWwyIO+jso2UvweZfo+dt6yfV8Mf3F+W91fnE4AYt6/Fu8u8D5D/
+0AiJ30eO7k4s75TIznqOUdZ4jToaGQ9KzZXGkQH/BqByFq4xJtc=
+=p6t6
+-----END PGP SIGNATURE-----
